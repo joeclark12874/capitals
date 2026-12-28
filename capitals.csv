@@ -1,0 +1,101 @@
+﻿Number,Capital,Country,Region,Approx Population
+1,London,United Kingdom,Europe,69000000
+2,Paris,France,Europe,68000000
+3,Berlin,Germany,Europe,84000000
+4,Madrid,Spain,Europe,49000000
+5,Rome,Italy,Europe,59000000
+6,Lisbon,Portugal,Europe,10700000
+7,Dublin,Ireland,Europe,5400000
+8,Amsterdam,Netherlands,Europe,18000000
+9,Brussels,Belgium,Europe,11800000
+10,Luxembourg City,Luxembourg,Europe,700000
+11,Bern,Switzerland,Europe,9000000
+12,Vienna,Austria,Europe,9200000
+13,Copenhagen,Denmark,Europe,6000000
+14,Stockholm,Sweden,Europe,10600000
+15,Oslo,Norway,Europe,5600000
+16,Helsinki,Finland,Europe,5600000
+17,Reykjavik,Iceland,Europe,400000
+18,Warsaw,Poland,Europe,37000000
+19,Prague,Czech Republic,Europe,10900000
+20,Bratislava,Slovakia,Europe,5400000
+21,Budapest,Hungary,Europe,9500000
+22,Bucharest,Romania,Europe,19000000
+23,Sofia,Bulgaria,Europe,6400000
+24,Athens,Greece,Europe,10400000
+25,Belgrade,Serbia,Europe,6600000
+26,Zagreb,Croatia,Europe,3900000
+27,Ljubljana,Slovenia,Europe,2100000
+28,Sarajevo,Bosnia and Herzegovina,Europe,3200000
+29,Tallinn,Estonia,Europe,1400000
+30,Riga,Latvia,Europe,1900000
+31,Vilnius,Lithuania,Europe,2900000
+32,Kyiv,Ukraine,Europe,38000000
+33,Moscow,Russia,Europe,144000000
+34,Valletta,Malta,Europe,600000
+35,Tokyo,Japan,Asia and the Middle East,123000000
+36,Beijing,China,Asia and the Middle East,1400000000
+37,New Delhi,India,Asia and the Middle East,1470000000
+38,Seoul,South Korea,Asia and the Middle East,52000000
+39,Pyongyang,North Korea,Asia and the Middle East,26500000
+40,Bangkok,Thailand,Asia and the Middle East,72000000
+41,Hanoi,Vietnam,Asia and the Middle East,102000000
+42,Jakarta,Indonesia,Asia and the Middle East,286000000
+43,Manila,Philippines,Asia and the Middle East,117000000
+44,Kuala Lumpur,Malaysia,Asia and the Middle East,36000000
+45,Singapore,Singapore,Asia and the Middle East,6000000
+46,Phnom Penh,Cambodia,Asia and the Middle East,18000000
+47,Dhaka,Bangladesh,Asia and the Middle East,176000000
+48,Kathmandu,Nepal,Asia and the Middle East,30000000
+49,Islamabad,Pakistan,Asia and the Middle East,255000000
+50,Kabul,Afghanistan,Asia and the Middle East,44000000
+51,Ulaanbaatar,Mongolia,Asia and the Middle East,3500000
+52,Tashkent,Uzbekistan,Asia and the Middle East,37000000
+53,Astana,Kazakhstan,Asia and the Middle East,21000000
+54,Tehran,Iran,Asia and the Middle East,92000000
+55,Baghdad,Iraq,Asia and the Middle East,47000000
+56,Riyadh,Saudi Arabia,Asia and the Middle East,35000000
+57,Abu Dhabi,United Arab Emirates,Asia and the Middle East,11000000
+58,Doha,Qatar,Asia and the Middle East,3100000
+59,Kuwait City,Kuwait,Asia and the Middle East,5000000
+60,Muscat,Oman,Asia and the Middle East,5500000
+61,Amman,Jordan,Asia and the Middle East,11500000
+62,Beirut,Lebanon,Asia and the Middle East,5800000
+63,Damascus,Syria,Asia and the Middle East,26000000
+64,Ankara,Turkey,Asia and the Middle East,86000000
+65,Tbilisi,Georgia,Asia and the Middle East,3800000
+66,Yerevan,Armenia,Asia and the Middle East,3000000
+67,Baku,Azerbaijan,Asia and the Middle East,10000000
+68,Cairo,Egypt,Africa,118000000
+69,Rabat,Morocco,Africa,38000000
+70,Algiers,Algeria,Africa,47000000
+71,Tunis,Tunisia,Africa,12000000
+72,Tripoli,Libya,Africa,7500000
+73,Khartoum,Sudan,Africa,52000000
+74,Addis Ababa,Ethiopia,Africa,135000000
+75,Nairobi,Kenya,Africa,57000000
+76,Kampala,Uganda,Africa,51000000
+77,Kigali,Rwanda,Africa,14500000
+78,Abuja,Nigeria,Africa,238000000
+79,Accra,Ghana,Africa,35000000
+80,Dakar,Senegal,Africa,19000000
+81,Kinshasa,DR Congo,Africa,113000000
+82,Harare,Zimbabwe,Africa,17000000
+83,Pretoria,South Africa,Africa,65000000
+84,"Washington, D.C.",United States,The Americas,342000000
+85,Ottawa,Canada,The Americas,41500000
+86,Mexico City,Mexico,The Americas,132000000
+87,Havana,Cuba,The Americas,10000000
+88,Kingston,Jamaica,The Americas,2800000
+89,Panama City,Panama,The Americas,4600000
+90,San José,Costa Rica,The Americas,5200000
+91,Bogotá,Colombia,The Americas,53000000
+92,Caracas,Venezuela,The Americas,28500000
+93,Quito,Ecuador,The Americas,18000000
+94,Lima,Peru,The Americas,34500000
+95,Santiago,Chile,The Americas,20000000
+96,Brasília,Brazil,The Americas,213000000
+97,Buenos Aires,Argentina,The Americas,46000000
+98,Montevideo,Uruguay,The Americas,3400000
+99,Canberra,Australia,Oceania,28000000
+100,Wellington,New Zealand,Oceania,5300000

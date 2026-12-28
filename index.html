@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capitals Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!-- The game: beside the map on wide screens, above it on narrow ones -->
+    <section id="game">
+      <header>
+        <h1>Capitals Game</h1>
+        <div id="modes">
+          <button id="solo" type="button">Solo</button>
+          <button id="two-players" type="button">Two players</button>
+        </div>
+      </header>
+      <p id="intro">Name a capital city for each letter, without repeats.</p>
+
+      <!-- game.js puts the letters of the word in here -->
+      <div id="word"></div>
+
+      <p id="prompt"></p>
+
+      <!-- Two-player game only: tap the player who got it first -->
+      <div id="players">
+        <button class="player" type="button"></button>
+        <button class="player" type="button"></button>
+      </div>
+
+      <form id="answer-form">
+        <input id="answer" type="text" aria-labelledby="prompt" autocomplete="off" spellcheck="false">
+        <button type="submit" class="main-button">Check</button>
+      </form>
+
+      <div id="buttons">
+        <button id="tell-me" type="button">I don't know, tell me</button>
+        <button id="new-word" type="button">New word</button>
+        <button id="reset-scores" type="button">Reset scores</button>
+      </div>
+
+      <!-- What happened with the last answer -->
+      <div id="feedback" role="status">
+        <p id="message"></p>
+        <p id="detail"></p>
+      </div>
+    </section>
+
+    <!-- game.js adds a pin to the map for each capital -->
+    <div id="map-area">
+      <div id="map">
+        <img src="worldmap.svg" alt="World map">
+      </div>
+    </div>
+
+    <!-- game.js adds each capital to this list -->
+    <ol id="answers"></ol>
+  </main>
+
+  <!-- data.js must load first, because game.js uses the list inside it -->
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
